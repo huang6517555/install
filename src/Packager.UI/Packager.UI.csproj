@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>Packager.UI</AssemblyName>
+    <RootNamespace>Packager.UI</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Packager.Core\Packager.Core.csproj" />
+    <ProjectReference Include="..\Packager.Detector\Packager.Detector.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\data\parameters.json" Link="data\parameters.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

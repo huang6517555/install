@@ -1,0 +1,1 @@
+print("ambiguous python")

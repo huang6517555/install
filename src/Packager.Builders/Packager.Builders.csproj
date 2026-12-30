@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Packager.Builders</AssemblyName>
+    <RootNamespace>Packager.Builders</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Packager.Core\Packager.Core.csproj" />
+    <ProjectReference Include="..\Packager.Packaging\Packager.Packaging.csproj" />
+  </ItemGroup>
+</Project>

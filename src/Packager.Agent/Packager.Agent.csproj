@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>Packager.Agent</AssemblyName>
+    <RootNamespace>Packager.Agent</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Packager.Core\Packager.Core.csproj" />
+    <ProjectReference Include="..\Packager.Detector\Packager.Detector.csproj" />
+    <ProjectReference Include="..\Packager.Runtime\Packager.Runtime.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Packager.Detector</AssemblyName>
+    <RootNamespace>Packager.Detector</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Packager.Core\Packager.Core.csproj" />
+  </ItemGroup>
+</Project>
